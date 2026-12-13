@@ -61,6 +61,7 @@ These tools help you manage your network, track your follower growth, and curate
 | [FollowBlue](https://followblue.app) | A service designed to help you gain real and targeted followers for your business or profile. |
 | [Bluesky Follower Explorer](https://bluesky-followers.advaith.io/) | An alternative client feature that lets you analyze the follower relationships of the accounts you follow. |
 | [Bluesky network analyser](https://bsky-follow-finder.theo.io/) | Helps you discover accounts that are followed by people you follow, but that you don't follow yet. |
+| [Unfollowers Checker](https://unfollowerschecker.com/bluesky) | Lists the accounts you follow that don't follow you back, for any handle, and lets you unfollow them in bulk after signing in with Bluesky OAuth. Open source. |
 
 ---
 
